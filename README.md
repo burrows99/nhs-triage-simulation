@@ -2,7 +2,7 @@
 
 ### *Reducing Patient Wait Times in NHS Triage Using a Mixture-of-Agents Simulation Framework*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-lightgrey.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![SimPy](https://img.shields.io/badge/SimPy-4.0+-green.svg)](https://simpy.readthedocs.io/)
 
@@ -217,3 +217,7 @@ git push origin feature/improvement
 ## 🔍 Keywords / Topics
 
 `healthcare-ai` `simulation` `nhs` `mixture-of-agents` `langgraph` `llm` `fhir` `simpy` `synthetic-data` `discrete-event-simulation` `ai-bias` `triage` `healthtech` `python` `university-of-surrey` `msc-dissertation`
+
+## License
+
+[MITNC-1.0](LICENSE) © Raunak Burrows.
